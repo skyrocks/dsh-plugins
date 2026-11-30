@@ -167,6 +167,18 @@
       },
       "versions": [
         {
+          "version": "0.1.11",
+          "publishTimestamp": 1796025697,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-go-quota",
+            "commit": "3f6dabb439bf672cf35dae2c64feaa2baeb3f3cc"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        },
+        {
           "version": "0.1.10",
           "publishTimestamp": 1794974046,
           "source": {
