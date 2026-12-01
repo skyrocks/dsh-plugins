@@ -205,6 +205,50 @@
       ]
     },
     {
+      "name": "@skyrocks/dsh-bailian-quota",
+      "title": {
+        "zh": "百炼 Token Plan 额度",
+        "en": "Bailian Token Plan quota"
+      },
+      "description": {
+        "zh": "输入框下方常驻显示阿里云百炼 Token Plan 的本月已用百分比与套餐剩余天数，内置一次点击即可完成的控制台登录，不装外部 CLI。",
+        "en": "Dock showing Alibaba Cloud Model Studio Token Plan monthly usage and remaining days, with a built-in one-click console login and no external CLI."
+      },
+      "author": "skyrocks",
+      "homepage": "https://github.com/skyrocks/dsh-bailian-quota",
+      "repository": {
+        "url": "https://github.com/skyrocks/dsh-bailian-quota"
+      },
+      "metadata": {
+        "category": "usage",
+        "keywords": [
+          "aliyun",
+          "bailian",
+          "token-plan",
+          "quota",
+          "usage",
+          "dsh-plugin"
+        ],
+        "labels": [
+          "subscription"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.2",
+          "publishTimestamp": 1796112118,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-bailian-quota",
+            "commit": "cbaae383d9a2bb88838c8246acc1375ca9bee08d"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
       "name": "@skyrocks/dsh-go-model-limits",
       "title": {
         "zh": "模型月度额度",

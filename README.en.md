@@ -1,7 +1,7 @@
 # skyrocks · DSH plugins
 
-Eleven small plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`):
-two dock balance and quota readouts under the composer, one labels every GO model with its monthly
+Twelve small plugins for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`):
+three dock balance and quota readouts under the composer, one labels every GO model with its monthly
 limit in the model picker, one turns "switch model" into tools the model itself can call, one
 gives sessions **real deletion** (trash + undo), one reports **where each turn went**, one keeps
 **several databases** in Settings so the model can query them, one charts **token usage by day /
@@ -13,6 +13,7 @@ daily **news digest** from the categories you pick — both with reviewable repo
 | --- | --- | --- |
 | [dsh-deepseek-cost](https://github.com/skyrocks/dsh-deepseek-cost) | DeepSeek balance · current-turn / day / week / month / lifetime spend | dock under the composer |
 | [dsh-go-quota](https://github.com/skyrocks/dsh-go-quota) | OpenCode GO 5-hour / weekly / monthly windows | dock under the composer |
+| [dsh-bailian-quota](https://github.com/skyrocks/dsh-bailian-quota) | Alibaba Cloud Model Studio Token Plan monthly usage and remaining days, with one-click console login | dock under the composer |
 | [dsh-go-model-limits](https://github.com/skyrocks/dsh-go-model-limits) | Official monthly limit for each OpenCode GO model, one colour per price | model menu tag |
 | [dsh-model-switcher](https://github.com/skyrocks/dsh-model-switcher) | `find_models` / `switch_model` tools, so the model can look up and switch models in chat | no UI (host tools) |
 | [dsh-session-trash](https://github.com/skyrocks/dsh-session-trash) | Delete a session into the trash, undo from the toast, restore or purge under Settings | session context menu + Settings page |
@@ -50,6 +51,9 @@ dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugi
 # OpenCode GO quota
 dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-go-quota-0.1.11.tgz"
 
+# Alibaba Cloud Bailian Token Plan quota
+dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-bailian-quota-0.1.2.tgz"
+
 # OpenCode GO model monthly limits
 dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-go-model-limits-0.1.4.tgz"
 
@@ -79,6 +83,7 @@ dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugi
 # Or track the GitHub default branch
 dsh plugin --profile desktop add github:skyrocks/dsh-deepseek-cost
 dsh plugin --profile desktop add github:skyrocks/dsh-go-quota
+dsh plugin --profile desktop add github:skyrocks/dsh-bailian-quota
 dsh plugin --profile desktop add github:skyrocks/dsh-go-model-limits
 dsh plugin --profile desktop add github:skyrocks/dsh-model-switcher
 dsh plugin --profile desktop add github:skyrocks/dsh-session-trash
@@ -177,6 +182,7 @@ ranking (first five rows, then **Load more**). Subagent sessions are included.
 | --- | --- |
 | dsh-deepseek-cost | `>= 0.2.1-rc.2 < 0.3.0` |
 | dsh-go-quota | `>= 0.2.1-rc.2 < 0.3.0` |
+| dsh-bailian-quota | `>= 0.2.1-rc.2 < 0.3.0` |
 | dsh-go-model-limits | `>= 0.2.1-rc.3 < 0.3.0` |
 | dsh-model-switcher | `>= 0.2.1-rc.3 < 0.3.0` |
 | dsh-session-trash | `>= 0.2.1-rc.3 < 0.3.0` |

@@ -1,7 +1,7 @@
 # skyrocks · DSH 插件
 
-十一个给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）用的小插件：
-两个把余额 / 额度常驻在**对话输入框下方**，一个在**模型选择列表**里标出每个 GO 模型的月度额度，
+十二个给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)（`dsh`）用的小插件：
+三个把余额 / 额度常驻在**对话输入框下方**，一个在**模型选择列表**里标出每个 GO 模型的月度额度，
 一个把「切模型」做成**模型自己可调用的工具**，一个给会话**补上真正的删除**（回收站 + 撤销），
 一个在**每一轮对话末尾**告诉你时间花在哪，一个在**设置里维护多个数据库**，让模型直接查，
 一个在**设置里按日 / 周 / 月统计所有会话的 token 消耗**，
@@ -12,6 +12,7 @@
 | --- | --- | --- |
 | [dsh-deepseek-cost](https://github.com/skyrocks/dsh-deepseek-cost) | DeepSeek 余额 · 本轮 / 今日 / 本周 / 本月 / 累计花费 | 输入框下方 dock |
 | [dsh-go-quota](https://github.com/skyrocks/dsh-go-quota) | OpenCode GO 套餐的 5 小时 / 周 / 月三窗口 | 输入框下方 dock |
+| [dsh-bailian-quota](https://github.com/skyrocks/dsh-bailian-quota) | 阿里云百炼 Token Plan 的本月已用百分比与套餐剩余天数，内置一键控制台登录 | 输入框下方 dock |
 | [dsh-go-model-limits](https://github.com/skyrocks/dsh-go-model-limits) | OpenCode GO 模型的官方 Monthly limit，每个价格值独立配色 | 模型菜单标签 |
 | [dsh-model-switcher](https://github.com/skyrocks/dsh-model-switcher) | `find_models` / `switch_model` 两个工具，让模型在对话里自己查、自己切模型 | 无界面（Host 工具） |
 | [dsh-session-trash](https://github.com/skyrocks/dsh-session-trash) | 右键删除会话，先移入回收站；可即时撤销，也能在设置里恢复 / 彻底删除 | 会话右键菜单 + 设置页 |
@@ -55,6 +56,9 @@ dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugi
 # OpenCode GO 用量
 dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-go-quota-0.1.11.tgz"
 
+# 阿里云百炼 Token Plan 额度
+dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-bailian-quota-0.1.2.tgz"
+
 # OpenCode GO 模型月度额度
 dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-go-model-limits-0.1.4.tgz"
 
@@ -85,6 +89,7 @@ dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugi
 # 或者跟随 GitHub 默认分支
 dsh plugin --profile desktop add github:skyrocks/dsh-deepseek-cost
 dsh plugin --profile desktop add github:skyrocks/dsh-go-quota
+dsh plugin --profile desktop add github:skyrocks/dsh-bailian-quota
 dsh plugin --profile desktop add github:skyrocks/dsh-go-model-limits
 dsh plugin --profile desktop add github:skyrocks/dsh-model-switcher
 dsh plugin --profile desktop add github:skyrocks/dsh-session-trash
@@ -180,6 +185,7 @@ Host 会定时抓取并缓存（默认 6 小时），不需要 API Key；抓取�
 | --- | --- |
 | dsh-deepseek-cost | `>= 0.2.1-rc.2 < 0.3.0` |
 | dsh-go-quota | `>= 0.2.1-rc.2 < 0.3.0` |
+| dsh-bailian-quota | `>= 0.2.1-rc.2 < 0.3.0` |
 | dsh-go-model-limits | `>= 0.2.1-rc.3 < 0.3.0` |
 | dsh-model-switcher | `>= 0.2.1-rc.3 < 0.3.0` |
 | dsh-session-trash | `>= 0.2.1-rc.3 < 0.3.0` |
