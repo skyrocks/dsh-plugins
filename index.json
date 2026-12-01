@@ -255,8 +255,8 @@
         "en": "Model monthly limits"
       },
       "description": {
-        "zh": "在模型选择列表里给 OpenCode GO 的每个模型显示官方月度额度（Monthly limit），每个价格值独立配色；额度由 Host 定时抓官方文档，官方账户等其他 provider 不受影响。",
-        "en": "Show the official OpenCode GO monthly limit on every GO model row in the model picker, with a distinct colour for every price value. The host refreshes it from the official docs on a schedule; official account and other providers stay untouched."
+        "zh": "在模型选择列表里给 OpenCode GO 的每个模型显示官方月度额度（Monthly limit），每个价格值独立配色；额度由 Host 定时抓官方模型接口，官方账户等其他 provider 不受影响。",
+        "en": "Show the official OpenCode GO monthly limit on every GO model row in the model picker, with a distinct colour for every price value. The host refreshes it from the official models API on a schedule; official account and other providers stay untouched."
       },
       "author": "skyrocks",
       "homepage": "https://github.com/skyrocks/dsh-go-model-limits",
@@ -278,6 +278,18 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.1.5",
+          "publishTimestamp": 1796118090,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-go-model-limits",
+            "commit": "1153bdb3998470badc6ebb306ee885f27cccdb4d"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        },
         {
           "version": "0.1.4",
           "publishTimestamp": 1794974352,
