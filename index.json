@@ -279,6 +279,18 @@
       },
       "versions": [
         {
+          "version": "0.1.6",
+          "publishTimestamp": 1796119595,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-go-model-limits",
+            "commit": "b83f2decbb4b0d0f3db0b96cb3330107a217b4b7"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        },
+        {
           "version": "0.1.5",
           "publishTimestamp": 1796118090,
           "source": {
@@ -312,6 +324,46 @@
           },
           "engines": {
             "dsh": ">=0.2.1-rc.3 <0.3.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@skyrocks/dsh-model-provider-label",
+      "title": {
+        "zh": "模型按钮显示供应商",
+        "en": "Provider on the model button"
+      },
+      "description": {
+        "zh": "输入框的模型按钮显示「供应商 · 模型名」，不同供应商下的同名模型一眼分得清；下拉行保持宿主原样。客户端渲染，不请求宿主、不联网。",
+        "en": "Show 「provider · model」 on the composer model button so same-named models from different providers are distinguishable; dropdown rows keep the host rendering. Pure client-side, no host requests, no network."
+      },
+      "author": "skyrocks",
+      "homepage": "https://github.com/skyrocks/dsh-model-provider-label",
+      "repository": {
+        "url": "https://github.com/skyrocks/dsh-model-provider-label"
+      },
+      "metadata": {
+        "category": "tools",
+        "keywords": [
+          "model",
+          "provider",
+          "composer",
+          "label",
+          "dsh-plugin"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.1",
+          "publishTimestamp": 1796119595,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-model-provider-label",
+            "commit": "f36e11cdf59e2cfcb2f09f0dd9a7c4dc37b96abb"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
           }
         }
       ]
