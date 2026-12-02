@@ -235,6 +235,18 @@
       },
       "versions": [
         {
+          "version": "0.1.7",
+          "publishTimestamp": 1796198466,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-bailian-quota",
+            "commit": "fdaffe2f4c26508048ab3a180a58430cae8a0436"
+          },
+          "engines": {
+            "dsh": ">=0.2.1-rc.2 <0.3.0"
+          }
+        },
+        {
           "version": "0.1.2",
           "publishTimestamp": 1796112118,
           "source": {
