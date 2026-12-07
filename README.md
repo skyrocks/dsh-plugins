@@ -21,7 +21,7 @@
 | [dsh-token-stats](https://github.com/skyrocks/dsh-token-stats) | 按日 / 周 / 月统计所有会话（含子代理）的 token：趋势柱、模型分布、会话排行 | 设置页 |
 | [dsh-mail-digest](https://github.com/skyrocks/dsh-mail-digest) | 定时抓取 IMAP 邮箱，逐封打标签写摘要，按线程梳理时间轴并总结，每轮出一份可回看的报告 | 侧边栏面板 + 报告页 |
 | [dsh-news-digest](https://github.com/skyrocks/dsh-news-digest) | 按勾选的类别每天搜一次实时新闻，出一份可回看的日报；上午第一次用 DSH 时也会补一次 | 侧边栏面板 + 报告页 |
-| [dsh-session-handoff](https://github.com/skyrocks/dsh-session-handoff) | 助手回复下方点一下，把最近 3 轮原文和更早内容的摘要投递到任意工作区的会话继续执行 | 消息工具条 + 会话选择器 |
+| [dsh-session-handoff](https://github.com/skyrocks/dsh-session-handoff) | 助手回复下方点一下把上下文投递到任意工作区的会话；也可在对话里用 handoff_* 工具派单并查回执 | 消息工具条 + 会话选择器 |
 
 <p align="center">
   <img src="assets/deepseek-cost-dock.png" alt="输入框下方的 DeepSeek 余额与花费" width="720">
@@ -84,7 +84,7 @@ dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugi
 dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-news-digest-0.1.2.tgz"
 
 # 会话交接
-dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-session-handoff-0.1.10.tgz"
+dsh plugin --profile desktop add "https://cdn.jsdelivr.net/gh/skyrocks/dsh-plugins@main/dist/skyrocks-dsh-session-handoff-0.2.2.tgz"
 
 # 或者跟随 GitHub 默认分支
 dsh plugin --profile desktop add github:skyrocks/dsh-deepseek-cost

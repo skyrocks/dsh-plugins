@@ -828,8 +828,8 @@
         "en": "Session handoff"
       },
       "description": {
-        "zh": "在助手回复的工具条里点一下，把最近 3 轮原文和更早内容的摘要投递到任意工作区的会话继续执行；目标会话先复述任务再等你确认。",
-        "en": "One click under any assistant reply sends the last 3 turns plus a summary of earlier context to a session in any workspace; the target restates the task before starting."
+        "zh": "在助手回复的工具条里点一下，把最近几轮原文和更早内容的摘要投递到任意工作区的会话继续执行；也可以在对话里用 handoff_send 直接派单，事后用 handoff_wait / handoff_jobs 查回执。",
+        "en": "One click under any assistant reply sends the recent turns plus a summary of earlier context to a session in any workspace; tools handoff_send / handoff_wait / handoff_jobs let the model dispatch a self-contained task and collect the receipt later."
       },
       "author": "skyrocks",
       "homepage": "https://github.com/skyrocks/dsh-session-handoff",
@@ -844,6 +844,8 @@
           "transfer",
           "context",
           "workspace",
+          "dispatch",
+          "tools",
           "client-plugin"
         ],
         "labels": []
@@ -856,6 +858,18 @@
             "type": "git",
             "url": "https://github.com/skyrocks/dsh-session-handoff",
             "commit": "641905bfdbaac3e708cd97eff4e86ca5f9bd3c8b"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        },
+        {
+          "version": "0.2.2",
+          "publishTimestamp": 1796610427,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/skyrocks/dsh-session-handoff",
+            "commit": "ed1c8af9c39cd84ce7b9f1f9ed24e2ee669426f0"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
